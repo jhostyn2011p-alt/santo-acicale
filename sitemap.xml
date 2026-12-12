@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Cambia TU-DOMINIO.com por tu dirección real cuando publiques el sitio -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://TU-DOMINIO.com/</loc></url>
+  <url><loc>https://TU-DOMINIO.com/terminos.html</loc></url>
+  <url><loc>https://TU-DOMINIO.com/privacidad.html</loc></url>
+  <url><loc>https://TU-DOMINIO.com/cookies.html</loc></url>
+</urlset>

@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Santo Acicale · Barbería a domicilio</title>
+  <meta name="description" content="Barbería a domicilio. Cortes y barba con asesoría personalizada, en el lugar que tú elijas. Agenda tu cita en línea en un minuto.">
+  <meta name="theme-color" content="#0B0B0C">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+
+  <!-- Google Search Console: pega aquí la etiqueta EXACTA que te entregue Search Console
+       (método "Etiqueta HTML"), por ejemplo:
+       <meta name="google-site-verification" content="XXXXXXXXXXXX"> -->
+
+  <!-- Datos estructurados para Google (negocio local). Cuando tengas dominio, añade "url": "https://tudominio.com" -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Santo Acicale",
+    "description": "Barbería a domicilio. Cortes y barba con asesoría personalizada, en el lugar que tú elijas.",
+    "telephone": "+573147359160",
+    "image": "img/logo-fondo.webp",
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "12:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "08:00", "closes": "19:00" }
+    ]
+  }
+  </script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="Santo Acicale">
+  <meta property="og:title" content="Santo Acicale · Barbería a domicilio">
+  <meta property="og:description" content="Cortes y barba a domicilio con asesoría personalizada. Agenda tu cita en línea.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ============ ENCABEZADO ============ -->
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a href="#inicio" class="brand" aria-label="Santo Acicale, inicio">
+        <span class="brand-mark" aria-hidden="true">SA</span>
+        <span class="brand-text"><strong>Santo</strong><em>Acicale</em></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu" class="menu" aria-label="Principal">
+        <a href="#domicilio">A domicilio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#contacto">WhatsApp</a>
+        <a href="#agenda" class="btn btn-primary btn-sm">Agendar cita</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============ INICIO ============ -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span id="openStatus">Servicio a domicilio</span></p>
+          <h1>EL PECADO <span class="accent">ES ANDAR</span><br>MAL PELUQUEADO</h1>
+          <p class="lead">Cortes y arreglo de barba con asesoría personalizada, en el lugar que tú elijas. Agenda en línea en un minuto.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#agenda">Agendar cita</a>
+            <a class="btn btn-ghost" href="#" data-wa data-wa-text="Hola Nicolás, quiero información sobre el servicio a domicilio de Santo Acicale." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          </div>
+          <ul class="hero-points">
+            <li>Vamos a tu casa, apartamento u oficina</li>
+            <li>Asesoría para elegir el estilo que mejor te queda</li>
+            <li>Eliges día y hora, sin llamar</li>
+          </ul>
+        </div>
+
+        <!-- Reemplaza img/hero.jpg por tu foto principal -->
+        <figure class="ph ph-hero">
+          <img src="img/nicolas barber.png" alt="Nicolás Ramírez atendiendo a un cliente a domicilio" onerror="this.remove()">
+          <figcaption class="ph-label">Foto principal<small>img/hero.jpg</small></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ SERVICIO A DOMICILIO ============ -->
+    <section class="section" id="domicilio">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Servicio a domicilio</p>
+          <h2>Nosotros vamos <span class="accent">donde tú estés</span></h2>
+          <p class="section-sub">No tienes que desplazarte ni esperar turno. Llevamos todo lo necesario para que salgas impecable sin salir de tu espacio.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-n">01</span>
+            <h3>Agenda</h3>
+            <p>Elige el día, la hora y el servicio. Solo toma un minuto.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-n">02</span>
+            <h3>Cuéntanos dónde</h3>
+            <p>Indica la dirección donde quieres recibir el servicio: casa, apartamento u oficina.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-n">03</span>
+            <h3>Llegamos a tu puerta</h3>
+            <p>Nicolás llega a la hora acordada con su equipo completo de barbería.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-n">04</span>
+            <h3>Sal impecable</h3>
+            <p>Corte y barba con asesoría personalizada, y todo queda limpio al terminar.</p>
+          </li>
+        </ol>
+
+        <div class="callout reveal">
+          <div>
+            <h3>¿Dónde atendemos?</h3>
+            <p>En la dirección que indiques al agendar. Confirmamos la cobertura y los detalles contigo por WhatsApp. Para tu comodidad, ten listo un espacio con buena luz y una silla.</p>
+          </div>
+          <a class="btn btn-primary" href="#agenda">Agendar mi cita</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICIOS ============ -->
+    <section class="section section-alt" id="servicios">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Servicios</p>
+          <h2>Elige tu <span class="accent">experiencia</span></h2>
+          <p class="section-sub">Todos los servicios se prestan a domicilio, sin costo adicional de desplazamiento dentro de la zona de cobertura.</p>
+        </div>
+
+        <!-- IMPORTANTE: los nombres y precios son de EJEMPLO. Edita data-service, data-price y los textos. -->
+        <div class="cards">
+          <article class="card service-card reveal" data-service="Corte de cabello" data-price="$35.000">
+            <h3>Corte de cabello</h3>
+            <p>Corte en la residencia a tu medida con asesoría de estilo y peinado final.</p>
+            <p class="price">$13.000</p>
+            <a class="link-arrow" href="#agenda" data-pick>Elegir este servicio →</a>
+          </article>
+          <article class="card service-card reveal" data-service="Arreglo de barba" data-price="$25.000">
+            <h3>Arreglo de barba</h3>
+            <p>Perfilado, cejas, rebaje y toalla caliente para una barba definida.</p>
+            <p class="price">$7.000</p>
+            <a class="link-arrow" href="#agenda" data-pick>Elegir este servicio →</a>
+          </article>
+          <article class="card service-card reveal" data-service="Corte + barba" data-price="$55.000">
+            <h3>Corte + barba</h3>
+            <p>El combo completo: cabello y barba en una sola visita.</p>
+            <p class="price">$16.000</p>
+            <a class="link-arrow" href="#agenda" data-pick>Elegir este servicio →</a>
+          </article>
+          <article class="card service-card reveal" data-service="Servicio imperial" data-price="$70.000">
+            <h3>Servicio imperial</h3>
+            <p>Corte a domicilio, barba, cejas y detalles. La experiencia completa.</p>
+            <p class="price">$20.000</p>
+            <a class="link-arrow" href="#agenda" data-pick>Elegir este servicio →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALERÍA ============ -->
+    <section class="section" id="galeria">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Galería</p>
+          <h2>Nuestro arte <span class="accent">en acción</span></h2>
+          <p class="section-sub">Los trabajos más recientes, tal como salen de la silla.</p>
+        </div>
+
+        <!-- Agrega tus fotos en la carpeta img/ con estos nombres (corte-1.jpg … corte-6.jpg) -->
+        <div class="gallery">
+          <figure class="ph reveal"><img src="img/corte 1.jpeg" alt="Corte de cabello 1" loading="lazy" onerror="this.remove()"><figcaption class="ph-label">Corte 1<small>img/corte-1.jpg</small></figcaption></figure>
+          <figure class="ph reveal"><img src="img/corte 2.jpeg" alt="Corte de cabello 2" loading="lazy" onerror="this.remove()"><figcaption class="ph-label">Corte 2<small>img/corte-2.jpg</small></figcaption></figure>
+          <figure class="ph reveal"><img src="img/corte 3.jpeg" alt="Corte de cabello 3" loading="lazy" onerror="this.remove()"><figcaption class="ph-label">Corte 3<small>img/corte-3.jpg</small></figcaption></figure>
+          <figure class="ph reveal"><img src="img/corte 4.jpeg" alt="Corte de cabello 4" loading="lazy" onerror="this.remove()"><figcaption class="ph-label">Corte 4<small>img/corte-4.jpg</small></figcaption></figure>
+          <figure class="ph reveal"><img src="img/corte 5.jpeg" alt="Corte de cabello 5" loading="lazy" onerror="this.remove()"><figcaption class="ph-label">Corte 5<small>img/corte-5.jpg</small></figcaption></figure>
+          <figure class="ph reveal"><img src="img/corte 6.jpeg" alt="Corte de cabello 6" loading="lazy" onerror="this.remove()"><figcaption class="ph-label">Corte 6<small>img/corte-6.jpg</small></figcaption></figure>
+        </div>
+
+        <p class="center reveal"><a class="btn btn-primary" href="#agenda">Quiero un corte así</a></p>
+      </div>
+    </section>
+
+    <!-- ============ AGENDA ============ -->
+    <section class="section section-alt" id="agenda">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Agenda</p>
+          <h2>Reserva tu <span class="accent">cita a domicilio</span></h2>
+          <p class="section-sub">Elige el día y la hora, cuéntanos dónde quieres el servicio y listo. Las horas ocupadas aparecen tachadas.</p>
+        </div>
+
+        <div class="booking">
+          <aside class="booking-info">
+            <h3>Horarios de atención</h3>
+            <ul class="hours" id="hoursList" aria-label="Horarios de atención"></ul>
+            <p class="note">Servicio exclusivamente a domicilio. Las citas deben agendarse con al menos 2 horas de anticipación.</p>
+            <p class="note demo" id="demoNote" hidden><strong>Modo demostración:</strong> las citas se guardan solo en este navegador y no se envían al administrador. Configura <code>apiUrl</code> en <code>script.js</code> para activar el envío real.</p>
+          </aside>
+
+          <div class="booking-main">
+            <form id="bookingForm" class="card form" novalidate>
+              <fieldset>
+                <legend>1 · Elige el día</legend>
+                <div class="days" id="days"></div>
+              </fieldset>
+
+              <fieldset id="slotsFieldset">
+                <legend>2 · Elige la hora</legend>
+                <div class="slots" id="slots"><p class="hint">Primero elige un día.</p></div>
+                <p class="hint" id="slotsHint" aria-live="polite"></p>
+              </fieldset>
+
+              <fieldset>
+                <legend>3 · Tus datos</legend>
+                <div class="fields">
+                  <div class="field">
+                    <label for="name">Nombre completo</label>
+                    <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required placeholder="Tu nombre">
+                  </div>
+                  <div class="field">
+                    <label for="age">Edad</label>
+                    <input id="age" name="age" type="number" inputmode="numeric" min="5" max="99" required placeholder="Ej. 25">
+                  </div>
+                  <div class="field">
+                    <label for="phone">Número de teléfono</label>
+                    <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" required placeholder="Ej. 300 123 4567">
+                  </div>
+                  <div class="field">
+                    <label for="service">Servicio</label>
+                    <select id="service" name="service" required>
+                      <option value="">Selecciona un servicio</option>
+                    </select>
+                  </div>
+                  <div class="field field-full">
+                    <label for="address">¿Dónde quieres el servicio?</label>
+                    <input id="address" name="address" type="text" autocomplete="street-address" maxlength="160" required placeholder="Barrio, dirección, conjunto / torre / apto…">
+                  </div>
+                  <div class="field field-full">
+                    <label for="notes">Observaciones <span class="opt">(opcional)</span></label>
+                    <textarea id="notes" name="notes" rows="2" maxlength="300" placeholder="Referencias para llegar, estilo que buscas, etc."></textarea>
+                  </div>
+                </div>
+
+                <!-- Campo trampa anti-spam: no lo borres -->
+                <div class="hp" aria-hidden="true">
+                  <label>No llenar este campo <input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></label>
+                </div>
+
+                <div class="checks">
+                  <label class="check">
+                    <input type="checkbox" id="acceptTerms" name="acceptTerms" required>
+                    <span>He leído y acepto los <a href="terminos.html" target="_blank" rel="noopener">Términos y Condiciones</a><span class="sr-only"> (se abre en una pestaña nueva)</span>.</span>
+                  </label>
+
+                  <label class="check">
+                    <input type="checkbox" id="acceptPrivacy" name="acceptPrivacy" required>
+                    <span>He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener">Política de Privacidad</a><span class="sr-only"> (se abre en una pestaña nueva)</span> y autorizo el tratamiento de mis datos personales para gestionar esta cita.</span>
+                  </label>
+
+                  <!-- Solo aparece si la edad escrita es menor de 18 años -->
+                  <label class="check" id="guardianRow" hidden>
+                    <input type="checkbox" id="guardianConsent" name="guardianConsent">
+                    <span>Soy el padre, la madre o el representante legal de la persona menor de edad, autorizo el servicio y el tratamiento de sus datos personales, y estaré presente durante la cita.</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <button class="btn btn-primary btn-block" type="submit" id="submitBtn">Confirmar cita</button>
+              <p class="status" id="formStatus" role="status" aria-live="polite"></p>
+              <noscript><p class="status error">Para agendar en línea activa JavaScript en tu navegador o escríbenos por WhatsApp.</p></noscript>
+            </form>
+
+            <!-- Confirmación -->
+            <div id="confirmation" class="card confirmation" hidden tabindex="-1">
+              <p class="eyebrow">Solicitud recibida</p>
+              <h3>¡Cita agendada!</h3>
+              <dl class="summary" id="cfSummary"></dl>
+              <p class="note" id="cfNote"></p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" id="cfWa" href="#" target="_blank" rel="noopener">Enviar detalles por WhatsApp a Nicolás</a>
+                <button class="btn btn-ghost" type="button" id="cfAgain">Agendar otra cita</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHATSAPP ============ -->
+    <section class="section" id="contacto">
+      <div class="container contact">
+        <div class="reveal">
+          <p class="eyebrow">Contacto directo</p>
+          <h2>Escríbele a <span class="accent">Nicolás</span> por WhatsApp</h2>
+          <p class="section-sub">¿Dudas sobre el servicio, la cobertura o el estilo que te conviene? Escribe tu mensaje y se abrirá WhatsApp listo para enviar al administrador.</p>
+          <a class="btn btn-ghost" href="https://wa.me/573147359160" data-wa data-wa-text="Hola Nicolás, quiero información sobre el servicio a domicilio de Santo Acicale." target="_blank" rel="noopener">Abrir WhatsApp directamente</a>
+        </div>
+
+        <form class="card form reveal" id="waForm">
+          <div class="field">
+            <label for="waName">Tu nombre</label>
+            <input id="waName" type="text" maxlength="80" autocomplete="name" required placeholder="¿Cómo te llamas?">
+          </div>
+          <div class="field">
+            <label for="waMsg">Tu mensaje</label>
+            <textarea id="waMsg" rows="4" maxlength="500" required placeholder="Escribe aquí tu consulta…"></textarea>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Enviar por WhatsApp</button>
+          <p class="note legal-note">Al enviar se abrirá WhatsApp con tu mensaje. Tratamos tus datos según nuestra <a href="privacidad.html">Política de Privacidad</a>.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PIE ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#inicio" class="brand" aria-label="Santo Acicale, inicio">
+          <span class="brand-mark" aria-hidden="true">SA</span>
+          <span class="brand-text"><strong>Santo</strong><em>Acicale</em></span>
+        </a>
+        <p class="note">Cortes y barba a domicilio con asesoría personalizada.</p>
+      </div>
+      <nav aria-label="Pie de página">
+        <h3>Explora</h3>
+        <ul>
+          <li><a href="#domicilio">A domicilio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#agenda">Agendar cita</a></li>
+          <li><a href="#contacto">WhatsApp</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Información legal">
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="terminos.html">Términos y Condiciones</a></li>
+          <li><a href="privacidad.html">Política de Privacidad</a></li>
+          <li><a href="cookies.html">Política de Cookies</a></li>
+          <li><button type="button" class="link-btn" data-cookie-settings>Configurar cookies</button></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Santo Acicale. Todos los derechos reservados.</span>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/573147359160" data-wa data-wa-text="Hola Nicolás, quiero información sobre el servicio a domicilio de Santo Acicale." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 3C7 3 3 6.8 3 11.5c0 1.9.7 3.7 1.8 5.1L4 21l4.6-1.2c1 .5 2.2.8 3.4.8 5 0 9-3.8 9-8.5S17 3 12 3z"/></svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="consent.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

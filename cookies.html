@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Política de Cookies · Santo Acicale</title>
+  <meta name="description" content="Política de Cookies de Santo Acicale: qué cookies usamos y cómo controlarlas.">
+  <meta name="theme-color" content="#0B0B0C">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header legal-header">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="Santo Acicale, volver al inicio">
+        <span class="brand-mark" aria-hidden="true">SA</span>
+        <span class="brand-text"><strong>Santo</strong><em>Acicale</em></span>
+      </a>
+      <a href="index.html#agenda" class="btn btn-ghost btn-sm">← Volver al sitio</a>
+    </div>
+  </header>
+
+  <main id="contenido" class="legal">
+    <div class="container">
+      <h1>Política de Cookies</h1>
+      <p class="updated">Versión 2026-12-11 · Última actualización: 11 de diciembre de 2026</p>
+
+      <p>Esta política explica qué son las cookies, cuáles usamos en este sitio y cómo puedes controlarlas.</p>
+
+      <h2>1. ¿Qué son las cookies y tecnologías similares?</h2>
+      <p>Son pequeños archivos o registros que el sitio guarda en tu navegador (por ejemplo, <em>cookies</em> o <em>almacenamiento local</em>) para recordar información o medir el uso del sitio.</p>
+
+      <h2>2. Qué usamos</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Nombre</th><th>Tipo</th><th>Para qué sirve</th><th>Duración</th><th>¿Necesita tu permiso?</th></tr></thead>
+          <tbody>
+            <tr><td><code>sa_cookie_consent</code> (almacenamiento local)</td><td>Necesaria</td><td>Recordar tu elección sobre cookies</td><td>Hasta que cambie la política o la borres</td><td>No</td></tr>
+            <tr><td><code>sa_demo_bookings</code> (almacenamiento local)</td><td>Necesaria</td><td>Solo en modo demostración del sitio: guarda en tu navegador las horas simuladas. No se usa cuando la agenda real está activa</td><td>Hasta que la borres</td><td>No</td></tr>
+            <tr><td><code>_ga</code>, <code>_ga_&lt;ID&gt;</code> (Google Analytics)</td><td>Analítica</td><td>Distinguir visitantes y contar visitas, páginas vistas y de dónde llegan, de forma estadística, para mejorar el sitio</td><td>Hasta 2 años</td><td><strong>Sí</strong>: solo se cargan si pulsas «Aceptar analíticas»</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>No usamos cookies de publicidad ni de seguimiento entre sitios.</p>
+      <p><strong>Otros servicios de terceros.</strong> El sitio carga las tipografías desde Google Fonts. Para entregarlas, Google recibe tu dirección IP y datos técnicos del navegador. Esto no instala cookies de seguimiento en tu equipo, pero puede implicar tratamiento de datos; más detalle en la <a href="privacidad.html">Política de Privacidad</a>.</p>
+
+      <h2>3. Tu elección</h2>
+      <ul>
+        <li>Las cookies necesarias funcionan sin pedir permiso porque son indispensables para el sitio y no recopilan datos para otros fines.</li>
+        <li>Las cookies analíticas <strong>no se activan</strong> hasta que las aceptes. Si las rechazas, el sitio funciona igual.</li>
+        <li>Puedes cambiar de decisión en cualquier momento con el botón «Configurar cookies» del pie de página. Si retiras tu permiso, dejamos de medir y borramos las cookies de Google Analytics de este sitio.</li>
+      </ul>
+      <p><button type="button" class="btn btn-primary btn-sm" data-cookie-settings>Cambiar mi elección de cookies</button></p>
+      <p class="note">Si no ves ninguna ventana al pulsar el botón, significa que en este momento el sitio no usa cookies analíticas.</p>
+
+      <h2>4. Cómo desactivarlas desde tu navegador</h2>
+      <p>También puedes bloquear o borrar cookies desde la configuración de tu navegador (Chrome, Safari, Firefox, Edge). Ten en cuenta que bloquear todo el almacenamiento puede impedir que recordemos tu elección. Google ofrece además un complemento para inhabilitar Google Analytics en todos los sitios.</p>
+
+      <h2>5. Cambios</h2>
+      <p>Si cambiamos las cookies que usamos, actualizaremos esta página y volveremos a pedir tu elección.</p>
+
+      <h2>6. Contacto</h2>
+      <p>Para dudas sobre cookies o datos personales: <span class="todo">nicolasramirez291104@gmail.com</span> o WhatsApp +57 314 735 9160.</p>
+
+      <nav class="legal-nav" aria-label="Documentos legales">
+        <a href="terminos.html">Términos y Condiciones</a>
+        <a href="privacidad.html">Política de Privacidad</a>
+        <a href="cookies.html">Política de Cookies</a>
+        <button type="button" class="link-btn" data-cookie-settings>Configurar cookies</button>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Santo Acicale. Todos los derechos reservados.</span>
+    </div>
+  </footer>
+
+  <script src="consent.js" defer></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

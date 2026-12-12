@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Cambia TU-DOMINIO.com por tu dirección real cuando publiques el sitio
+Sitemap: https://TU-DOMINIO.com/sitemap.xml
